@@ -34,7 +34,7 @@
      1. HERO GOLDEN FIREWORKS & FALLING PARTICLES
   ------------------------------------------------------------------------ */
   const heroCanvas = document.getElementById('fireworksCanvas');
-  const heroSection = document.getElementById('home');
+  const heroSection = heroCanvas ? heroCanvas.parentElement : document.getElementById('home');
   const toggleBtn = document.getElementById('toggleFireworksBtn');
   const finaleBtn = document.getElementById('grandFinaleBtn');
   const pauseIcon = document.getElementById('fwPauseIcon');
